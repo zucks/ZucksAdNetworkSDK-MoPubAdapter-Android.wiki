@@ -2,5 +2,5 @@
 
 ## Select Language
 
-- [English](Getting-Started.md)
-- [日本語](導入手順.md)
+- [English](Getting-Started)
+- [日本語](導入手順)
