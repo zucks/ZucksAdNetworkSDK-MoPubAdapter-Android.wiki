@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prerequisites
 
 - You will need a ZucksAdNetwork account.
@@ -13,6 +11,7 @@ Andorid 4.0+
 
 - Banner Ads(320x50)
 - Interstitial(FullScreen) Ads(320x480)
+- Native Ads(Custom layout)
 
 ## Integration Steps
 
@@ -28,6 +27,7 @@ Create a ZucksAdNetwork ad unit with reference to <a href="https://github.com/zu
 
 - To create inventory corresponding to Banner (320 x 50), select `バナー広告` from `広告の種類`
 - To create inventory corresponding to Fullscreen (320 x 480), select `全画面(縦)インタースティシャル` from `広告の種類`
+- To create inventory corresponding to Native Ad(Custom layout), select `ネイティブ広告` from `広告の種類` and select `ネイティブ標準(114x114)` or `ネイティブビッグバナー(1200x628)` from `枠のサイズ`
 
 ## Setting up MoPub custom network
 
@@ -37,6 +37,7 @@ Set up a custom event class to link with ZucksAdNetwork on the MoPub dashboard.
 2. Set the following in "CUSTOM EVENT CLASS" of Ad Unit for which mediation is to be set.
     - Banner : `com.mopub.mobileads.ZucksBanner`
     - Interstitial(FullScreen) : `com.mopub.mobileads.ZucksFullscreen`
+    - Native : `com.mopub.nativeads.ZucksNative`
 3. Set the Frame ID obtained on Zucks Ad Network dashboard to "CUSTOM EVENT ClASS DATA" as follows.
 
         {"frameId":"<Enter your Zucks Frame ID here>"}
@@ -66,7 +67,7 @@ repositories {
  
 dependencies {
   compile 'net.zucks:zucks-ad-network-sdk:X.X.X'
-  compile 'net.zucks:zucks-ad-network-mopub-adapter:1.0.0'
+  compile 'net.zucks:zucks-ad-network-mopub-adapter:1.1.0'
 }
 ```
 
