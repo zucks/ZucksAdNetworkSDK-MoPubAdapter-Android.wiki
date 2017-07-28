@@ -1,4 +1,4 @@
-# ZucksAdNetworkSDK MoPubMediation Adapter for iOS
+# ZucksAdNetworkSDK MoPubMediation Adapter for Android
 
 ## Select Language
 
