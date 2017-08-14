@@ -5,7 +5,7 @@
 
 ## Supported platforms
 
-Andorid 4.0+
+Andorid 4.1+
 
 ## Supported Ad formats
 
