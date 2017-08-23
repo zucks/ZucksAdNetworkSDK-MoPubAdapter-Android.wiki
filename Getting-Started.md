@@ -40,7 +40,7 @@ Set up a custom event class to link with ZucksAdNetwork on the MoPub dashboard.
     - Native : `com.mopub.nativeads.ZucksNative`
 3. Set the Frame ID obtained on Zucks Ad Network dashboard to "CUSTOM EVENT ClASS DATA" as follows.
 
-        {"frameId":"<Enter your Zucks Frame ID here>"}
+        {"frame_id":"<Enter your Zucks Frame ID here>"}
 
 <img src="img/mopub_configure_mediation.png">
 
