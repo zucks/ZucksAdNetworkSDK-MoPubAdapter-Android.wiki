@@ -67,8 +67,8 @@ repositories {
 }
  
 dependencies {
-  compile 'net.zucks:zucks-ad-network-sdk:X.X.X'
-  compile 'net.zucks:zucks-ad-network-mopub-adapter:1.2.0'
+  implementation 'net.zucks:zucks-ad-network-sdk:X.X.X'
+  implementation 'net.zucks:zucks-ad-network-mopub-adapter:1.2.0'
 }
 ```
 
@@ -80,7 +80,7 @@ dependencies {
 - Add the following settings to `build.gradle` as necessary.
 ```
 dependencies {
-  compile fileTree(dir: 'libs', include: ['*.jar'])
+  implementation fileTree(dir: 'libs', include: ['*.jar'])
 }
 ```
 - Sync Project with Gradle Files.
