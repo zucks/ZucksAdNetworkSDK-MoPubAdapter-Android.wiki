@@ -1,3 +1,9 @@
+## Changelog
+
+Changelog is here:
+
+- https://github.com/zucks/ZucksAdNetworkSDK-Maven/releases
+
 ## Prerequisites
 
 - You will need a Zucks Ad Network account.
@@ -62,17 +68,21 @@ Add the following settings to `build.gradle`.
 ```
 repositories {
   maven {
-    url 'https://raw.githubusercontent.com/zucks/ZucksAdNetworkSDK-Maven/master/'
+    url 'https://github.com/zucks/ZucksAdNetworkSDK-Maven/raw/master/'
   }
 }
  
 dependencies {
-  implementation 'net.zucks:zucks-ad-network-sdk:X.X.X'
-  implementation 'net.zucks:zucks-ad-network-mopub-adapter:1.2.0'
+  implementation 'net.zucks:zucks-ad-network-mopub-adapter:1.3.0'
 }
 ```
 
 #### Manually
+
+ZucksAdNetworkSDK MoPubMediation Adapter for Android has been supported only distribution through Maven since v1.3.0.
+
+<details>
+<summary>Download previous version (v1.2.0)</summary>
 
 - Download Zucks Ad Network SDK from <a href="https://github.com/zucks/ZucksAdNetworkSDK-Android/releases/latest" target="_blank">this link</a>
 - Download the MoPub mediation adapter from <a href="https://github.com/zucks/ZucksAdNetworkSDK-MoPubAdapter-Android/releases/latest" target="_blank">this link</a>
@@ -85,3 +95,4 @@ dependencies {
 ```
 - Sync Project with Gradle Files.
 
+</details>
