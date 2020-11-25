@@ -11,7 +11,7 @@ Changelog is here:
 
 ## Supported platforms
 
-Andorid 4.1+
+Andorid 4.4+
 
 ## Supported Ad formats
 
@@ -73,7 +73,7 @@ repositories {
 }
  
 dependencies {
-  implementation 'net.zucks:zucks-ad-network-mopub-adapter:1.3.0'
+  implementation 'net.zucks:zucks-ad-network-mopub-adapter:2.0.0'
 }
 ```
 
