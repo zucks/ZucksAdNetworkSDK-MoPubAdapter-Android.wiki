@@ -19,6 +19,7 @@ Andorid 4.4+
 - Medium(300x250)
 - Fullscreen
 - Native
+- Rewarded video
 
 ## Integration Steps
 
@@ -45,6 +46,7 @@ Set up a custom event class to link with Zucks Ad Network on the MoPub dashboard
     - Banner, Medium : `com.mopub.mobileads.ZucksBanner`
     - Fullscreen : `com.mopub.mobileads.ZucksFullscreen`
     - Native : `com.mopub.nativeads.ZucksNative`
+    - Rewarded video : `com.mopub.mobileads.ZucksRewardedAd`
 3. Set the Frame ID obtained on Zucks Ad Network dashboard to "Custom Event Class Data" as follows.
 
         {"frame_id":"<Enter your Zucks Frame ID here>"}
@@ -57,7 +59,34 @@ Refer to the <a href="https://developers.mopub.com/docs/ui/networks/#unsupported
 
 ※ If you have already installed MoPubSDK, go to [Incorporate Zucks Ad Network SDK and MoPub mediation adapter](#incorporate-zucks-ad-network-sdk-and-mopub-mediation-adapter)
 
-Incorporate SDK with reference to <a href="https://developers.mopub.com/docs/android/getting-started/" target="_blank">this link</a>
+Incorporate SDK with reference to <a href="https://developers.mopub.com/publishers/android/integrate/" target="_blank">this link</a>
+
+### Implement ads
+
+#### Banner / Medium
+
+Implement with referring to the document provided by MoPub.
+
+- https://developers.mopub.com/publishers/android/banner/
+
+#### Fullscreen
+
+Implement with referring to the document provided by MoPub.
+
+- https://developers.mopub.com/publishers/android/banner/
+
+#### Native
+
+Implement with referring to the document provided by MoPub.
+
+- https://developers.mopub.com/publishers/android/native-adplacer/
+
+#### Rewarded video
+
+Implement with referring to the document provided by MoPub.  
+Also, Implement the `Lifecycle Callbacks` described in Step 5.
+
+- https://developers.mopub.com/publishers/android/rewarded-video/
 
 ### Incorporate Zucks Ad Network SDK and MoPub mediation adapter
 
@@ -73,7 +102,7 @@ repositories {
 }
  
 dependencies {
-  implementation 'net.zucks:zucks-ad-network-mopub-adapter:2.0.0'
+  implementation 'net.zucks:zucks-ad-network-mopub-adapter:4.8.1.0'
 }
 ```
 
@@ -96,3 +125,26 @@ dependencies {
 - Sync Project with Gradle Files.
 
 </details>
+
+#### Configure additional network
+
+Initialize MoPub with `com.mopub.mobileads.ZucksAdapterConfiguration` as Additional Network.
+
+```java
+MoPub.initializeSdk(
+        /* Context */,
+        new SdkConfiguration.Builder(/* Ad Unit ID */)
+                .withAdditionalNetwork(ZucksAdapterConfiguration.class.getName())
+                // ...
+                .build(),
+        /* SdkInitializationListener */
+);
+```
+
+If your specified Log Level is `INFO` or greater, will output the following logs.
+
+```
+I/MoPub: [com.mopub.common.MoPub$InternalSdkInitializationListener][onInitializationFinished] SDK initialized and ready to display ads.
+    Initialized adapters:
+    ZucksAdapterConfiguration: Adapter version <Adapter Version>, SDK version <SDK Version>
+```
