@@ -102,7 +102,7 @@ repositories {
 }
  
 dependencies {
-  implementation 'net.zucks:zucks-ad-network-mopub-adapter:4.8.1.0'
+  implementation 'net.zucks:zucks-ad-network-mopub-adapter:4.8.3.0'
 }
 ```
 
