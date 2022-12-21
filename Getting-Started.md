@@ -1,3 +1,6 @@
+<details>
+<summary>Zucks Ad Network MoPub Mediation Adapter is no longer supported.</summary>
+
 ## Changelog
 
 Changelog is here:
@@ -148,3 +151,5 @@ I/MoPub: [com.mopub.common.MoPub$InternalSdkInitializationListener][onInitializa
     Initialized adapters:
     ZucksAdapterConfiguration: Adapter version <Adapter Version>, SDK version <SDK Version>
 ```
+
+</details>
